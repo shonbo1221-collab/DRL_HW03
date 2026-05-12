@@ -1,0 +1,7 @@
+{
+  "mode": "player",
+  "episodes": 30,
+  "average_reward": 9.656666666666666,
+  "success_rate": 1.0,
+  "average_steps": 4.433333333333334
+}

@@ -1,0 +1,7 @@
+{
+  "mode": "random",
+  "episodes": 30,
+  "average_reward": -7.823333333333336,
+  "success_rate": 0.03333333333333333,
+  "average_steps": 38.7
+}

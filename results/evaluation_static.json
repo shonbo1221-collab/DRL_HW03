@@ -1,0 +1,7 @@
+{
+  "mode": "static",
+  "episodes": 30,
+  "average_reward": -4.900000000000003,
+  "success_rate": 0.0,
+  "average_steps": 40.0
+}
